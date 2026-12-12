@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta name="subject" content="Ordem Paranormal Fichas">
+        <title>Arquivo Paranormal</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+        <h1>Arquivo Paranormal</h1>
+        <h2>Departamento de investigações paranormais</h2>
+        <p class="confidencial">confidencial</p>
+        </header>
+        <main>
+        <form action="ficha.html" method="GET">
+        <div>           MARCADO
+            <label for="marcado">Identificação do Marcado</label>
+            <input type="text" id="marcado" placeholder="Nome do Marcado" name="marcado" required>
+        </div>
+        <div>           JOGADOR
+            <label for="jogador">Identificação do Jogador</label>
+            <input type="text" id="jogador" placeholder="Nome do Jogador" name="jogador" required>
+        </div>
+        <div>           ORIGEM
+            <label for="origem">Origem do marcado</label>
+            <select id="origem" name="origem" required>   
+                <option value="Selecione Sua Origem" selected disabled>Selecione Sua Origem</option>
+                <option value="Acadêmico">Acadêmico</option>
+                <option value="Agente de saúde">Agente de Saúde</option>
+                <option value="Amnésico">Amnésico</option>
+                <option value="Artista">Artista</option>
+                <option value="Atleta">Atleta</option>
+                <option value="Chef">Chef</option>
+                <option value="Cientista forense">Cientista Forense</option>
+                <option value="Criminoso">Criminoso</option>
+                <option value="Cultista arrependido">Cultista Arrependido</option>
+                <option value="Desgarrado">Desgarrado</option>
+                <option value="Dublê">Dublê</option>
+                <option value="Engenheiro">Engenheiro</option>
+                <option value="Escritor">Escritor</option>
+                <option value="Executivo">Executivo</option>
+                <option value="Gaudério abutre">Gaudério Abutre</option>
+                <option value="Ginasta">Ginasta</option>
+                <option value="Investigador">Investigador</option>
+                <option value="Jornalista">Jornalista</option>
+                <option value="Lutador">Lutador</option>
+                <option value="Magnata">Magnata</option>
+                <option value="Mercenário">Mercenário</option>
+                <option value="Militar">Militar</option>
+                <option value="Operário">Operário</option>
+                <option value="Policial">Policial</option>
+                <option value="Professor">Professor</option>
+                <option value="Religioso">Religioso</option>
+                <option value="Revoltado">Revoltado</option>
+                <option value="Servidor público">Servidor Público</option>
+                <option value="Teórico da conspiração">Teórico da Conspiração</option>
+                <option value="T.I.">T.I.</option>
+                <option value="Trabalhador rural">Trabalhador Rural</option>
+                <option value="Trambiqueiro">Trambiqueiro</option>
+                <option value="Universitário">Universitário</option>
+                <option value="Vítima">Vítima</option>
+            </select>
+        </div>
+        <div>           CLASSE
+                        <label for="classe">Classe do marcado</label>
+            <select id="classe" name="classe" required>   
+                <option value="Selecione Sua Classe" selected disabled>Selecione Sua Classe</option>
+                <option value="combatente">Combatente</option>
+                <option value="especialista">Especialista</option>
+                <option value="ocultista">Ocultista</option>
+                <option value="mundano">Mundano</option>
+                <option value="sobrevivente">Sobrevivente</option>
+            </select>
+        </div>
+        <div>
+           <label for="nex">EXPOSIÇÃO AO PARANORMAL</label>
+            <input type="number"  id= "nex" name="nex" step="5" value="0" max="99" min="0" required>
+        </div>
+        <fieldset> 
+            <p class="atributos">Atributos do Marcado</p>
+            <label for="forca">Força (FOR)</label>
+            <input type="number" id="forca" name="forca" min="0" max="5" required>
+            <p></p>
+            <label for="agilidade">Agilidade (AGI)</label>
+            <input type="number" id="agilidade" name="agilidade" min="0" max="5" required>
+            <p></p>
+            <label for="vigor">Vigor (VIG)</label>
+            <input type="number" id="vigor" name="vigor" min="0" max="5" required>
+            <p></p>
+            <label for="intelecto">Intelecto (INT)</label>
+            <input type="number" id="intelecto" name="intelecto" min="0" max="5" required>
+            <p></p>
+            <label for="presenca">Presença (PRE)</label>
+            <input type="number" id="presenca" name="presenca" min="0" max="5" required>
+        </fieldset>
+        <div>
+           <label for="historia">História do Marcado</label>
+            <textarea id="historia" rows="5" name="historia"> </textarea>
+        </div>
+        <button type="submit">Criar Personagem</button>
+        </form>
+        </main>
+          <script src="script.js"></script>
+    </body>
+</html>

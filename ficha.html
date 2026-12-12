@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title id="tituloAba">Arquivo Paranormal</title>
+        <link rel="stylesheet" href="ficha.css">
+    </head>
+  
+    <body>
+        <h1>Arquivo Paranormal</h1>
+        <h2>Ficha do Marcado</h2>
+       <form>
+        <div>
+            <h3>Identificação do Marcado</h3>
+            <p><span id="marcado"></span></p>
+            <p><span id="jogador"></span></p>
+        </div>
+        <div>
+            <h3>Origem do Marcado</h3>
+            <p><span id="origem"></span></p>
+        </div>
+        <div>
+            <h3>Classe do Marcado</h3>
+            <p><span id="classe"></span></p>
+        </div>
+        <div>
+            <h3>Exposição ao Paranormal</h3>
+            <p><span id="nex"></span></p>
+        </div>
+        <fieldset>
+            <h3>Atributos do Marcado</h3>
+            <p>Força (FOR): <span id="forca"></span></p> <button id="menosforca" type="button">-FOR</button> <button id="maisforca" type="button">+FOR</button> <button id="rolarforca" type="button">Rolar</button>
+            <p>Agilidade (AGI): <span id="agilidade"></span></p> <button id="menosagilidade" type="button">-AGI</button> <button id="maisagilidade" type="button">+AGI</button><button id="rolaragilidade" type="button">Rolar</button>
+            <p>Vigor (VIG): <span id="vigor"></span></p> <button id="menosvigor" type="button">-VIG</button> <button id="maisvigor" type="button">+VIG</button><button id="rolarvigor" type="button">Rolar</button>
+            <p>Intelecto (INT): <span id="intelecto"></span></p> <button id="menosintelecto" type="button">-INT</button> <button id="maisintelecto" type="button">+INT</button><button id="rolarintelecto" type="button">Rolar</button>
+            <p>Presença (PRE): <span id="presenca"></span></p> <button id="menospresenca" type="button">-PRE</button> <button id="maispresenca" type="button">+PRE</button><button id="rolarpresenca" type="button">Rolar</button>
+<p></p>
+            <div id="autorolagem">
+    <p id="rolagem"></p>
+    <button id="rolar" type="button">Rolar Dado</button>
+</div>
+
+<div id="dadosforca"></div>
+<div id="dadosagilidade"></div>
+<div id="dadosvigor"></div>
+<div id="dadosintelecto"></div>
+<div id="dadospresenca"></div>
+        </fieldset>
+        <fieldset>
+            <h3>História do Marcado</h3>
+            <p><span id="historia"></span></p>
+        </fieldset>
+        <div>
+        <p></p>
+        <p></p>
+        <p></p>
+        </div>
+        <div>
+       <div class="recurso">
+    <label>Pontos de Vida (PV)</label>
+
+    <div class="barra">
+        <div class="preenchimento vida" id="barraPV"></div>
+        <span id="pv">20</span>
+    </div>
+
+    <button id="menospv" type="button">-PV</button>
+    <button id="maispv" type="button">+PV</button>
+</div>
+
+<div class="recurso">
+    <label>Sanidade (SAN)</label>
+
+    <div class="barra">
+        <div class="preenchimento sanidade" id="barraSAN"></div>
+        <span id="san">20</span>
+    </div>
+
+    <button id="menossan" type="button">-SAN</button>
+    <button id="maissan" type="button">+SAN</button>
+</div>
+
+<div class="recurso">
+    <label>Pontos de Esforço (PE)</label>
+
+    <div class="barra">
+        <div class="preenchimento esforco" id="barraPE"></div>
+        <span id="pe">20</span>
+    </div>
+
+    <button id="menospe" type="button">-PE</button>
+    <button id="maispe" type="button">+PE</button>
+</div>
+        <p></p>
+        <fieldset>
+            <legend>Perícias</legend>
+<p></p>
+<label>Acrobacia</label>
+<input type="radio" name="acrobacia" value="+5">
+<input type="radio" name="acrobacia" value="+10">
+<input type="radio" name="acrobacia" value="+15">
+<button id="rolaracrobacia" type="button">Rolar</button>
+<span id="resultadoacrobacia"></span>
+
+<p></p>
+<label>Adestramento</label>
+<input type="radio" name="adestramento" value="+5">
+<input type="radio" name="adestramento" value="+10">
+<input type="radio" name="adestramento" value="+15">
+<button id="rolaradestramento" type="button">Rolar</button>
+<span id="resultadoadestramento"></span>
+
+<p></p>
+<label>Artes</label>
+<input type="radio" name="artes" value="+5">
+<input type="radio" name="artes" value="+10">
+<input type="radio" name="artes" value="+15">
+<button id="rolarartes" type="button">Rolar</button>
+<span id="resultadoartes"></span>
+
+<p></p>
+<label>Atletismo</label>
+<input type="radio" name="atletismo" value="+5">
+<input type="radio" name="atletismo" value="+10">
+<input type="radio" name="atletismo" value="+15">
+<button id="rolaratletismo" type="button">Rolar</button>
+<span id="resultadoatletismo"></span>
+
+<p></p>
+<label>Atualidades</label>
+<input type="radio" name="atualidades" value="+5">
+<input type="radio" name="atualidades" value="+10">
+<input type="radio" name="atualidades" value="+15">
+<button id="rolaratualidades" type="button">Rolar</button>
+<span id="resultadoatualidades"></span>
+
+<p></p>
+<label>Ciências</label>
+<input type="radio" name="ciencias" value="+5">
+<input type="radio" name="ciencias" value="+10">
+<input type="radio" name="ciencias" value="+15">
+<button id="rolarciencias" type="button">Rolar</button>
+<span id="resultadociencias"></span>
+
+<p></p>
+<label>Crime</label>
+<input type="radio" name="crime" value="+5">
+<input type="radio" name="crime" value="+10">
+<input type="radio" name="crime" value="+15">
+<button id="rolarcrime" type="button">Rolar</button>
+<span id="resultadocrime"></span>
+
+<p></p>
+<label>Diplomacia</label>
+<input type="radio" name="diplomacia" value="+5">
+<input type="radio" name="diplomacia" value="+10">
+<input type="radio" name="diplomacia" value="+15">
+<button id="rolardiplomacia" type="button">Rolar</button>
+<span id="resultadodiplomacia"></span>
+
+<p></p>
+<label>Enganação</label>
+<input type="radio" name="enganacao" value="+5">
+<input type="radio" name="enganacao" value="+10">
+<input type="radio" name="enganacao" value="+15">
+<button id="rolarenganacao" type="button">Rolar</button>
+<span id="resultadoenganacao"></span>
+
+<p></p>
+<label>Fortitude</label>
+<input type="radio" name="fortitude" value="+5">
+<input type="radio" name="fortitude" value="+10">
+<input type="radio" name="fortitude" value="+15">
+<button id="rolarfortitude" type="button">Rolar</button>
+<span id="resultadofortitude"></span>
+
+<p></p>
+<label>Furtividade</label>
+<input type="radio" name="furtividade" value="+5">
+<input type="radio" name="furtividade" value="+10">
+<input type="radio" name="furtividade" value="+15">
+<button id="rolarfurtividade" type="button">Rolar</button>
+<span id="resultadofurtividade"></span>
+
+<p></p>
+<label>Iniciativa</label>
+<input type="radio" name="iniciativa" value="+5">
+<input type="radio" name="iniciativa" value="+10">
+<input type="radio" name="iniciativa" value="+15">
+<button id="rolariniciativa" type="button">Rolar</button>
+<span id="resultadoiniciativa"></span>
+
+<p></p>
+<label>Intimidação</label>
+<input type="radio" name="intimidacao" value="+5">
+<input type="radio" name="intimidacao" value="+10">
+<input type="radio" name="intimidacao" value="+15">
+<button id="rolarintimidacao" type="button">Rolar</button>
+<span id="resultadointimidacao"></span>
+
+<p></p>
+<label>Intuição</label>
+<input type="radio" name="intuicao" value="+5">
+<input type="radio" name="intuicao" value="+10">
+<input type="radio" name="intuicao" value="+15">
+<button id="rolarintuicao" type="button">Rolar</button>
+<span id="resultadointuicao"></span>
+
+<p></p>
+<label>Investigação</label>
+<input type="radio" name="investigacao" value="+5">
+<input type="radio" name="investigacao" value="+10">
+<input type="radio" name="investigacao" value="+15">
+<button id="rolarinvestigacao" type="button">Rolar</button>
+<span id="resultadoinvestigacao"></span>
+
+<p></p>
+<label>Luta</label>
+<input type="radio" name="luta" value="+5">
+<input type="radio" name="luta" value="+10">
+<input type="radio" name="luta" value="+15">
+<button id="rolarluta" type="button">Rolar</button>
+<span id="resultadoluta"></span>
+
+<p></p>
+<label>Medicina</label>
+<input type="radio" name="medicina" value="+5">
+<input type="radio" name="medicina" value="+10">
+<input type="radio" name="medicina" value="+15">
+<button id="rolarmedicina" type="button">Rolar</button>
+<span id="resultadomedicina"></span>
+
+<p></p>
+<label>Ocultismo</label>
+<input type="radio" name="ocultismo" value="+5">
+<input type="radio" name="ocultismo" value="+10">
+<input type="radio" name="ocultismo" value="+15">
+<button id="rolarocultismo" type="button">Rolar</button>
+<span id="resultadoocultismo"></span>
+
+<p></p>
+<label>Percepção</label>
+<input type="radio" name="percepcao" value="+5">
+<input type="radio" name="percepcao" value="+10">
+<input type="radio" name="percepcao" value="+15">
+<button id="rolarpercepcao" type="button">Rolar</button>
+<span id="resultadopercepcao"></span>
+
+<p></p>
+<label>Pilotagem</label>
+<input type="radio" name="pilotagem" value="+5">
+<input type="radio" name="pilotagem" value="+10">
+<input type="radio" name="pilotagem" value="+15">
+<button id="rolarpilotagem" type="button">Rolar</button>
+<span id="resultadopilotagem"></span>
+
+<p></p>
+<label>Pontaria</label>
+<input type="radio" name="pontaria" value="+5">
+<input type="radio" name="pontaria" value="+10">
+<input type="radio" name="pontaria" value="+15">
+<button id="rolarpontaria" type="button">Rolar</button>
+<span id="resultadopontaria"></span>
+
+<p></p>
+<label>Profissão</label>
+<input type="radio" name="profissao" value="+5">
+<input type="radio" name="profissao" value="+10">
+<input type="radio" name="profissao" value="+15">
+<button id="rolarprofissao" type="button">Rolar</button>
+<span id="resultadoprofissao"></span>
+
+<p></p>
+<label>Reflexos</label>
+<input type="radio" name="reflexos" value="+5">
+<input type="radio" name="reflexos" value="+10">
+<input type="radio" name="reflexos" value="+15">
+<button id="rolarreflexos" type="button">Rolar</button>
+<span id="resultadoreflexos"></span>
+
+<p></p>
+<label>Religião</label>
+<input type="radio" name="religiao" value="+5">
+<input type="radio" name="religiao" value="+10">
+<input type="radio" name="religiao" value="+15">
+<button id="rolarreligião" type="button">Rolar</button>
+<span id="resultadoreligião"></span>
+
+<p></p>
+<label>Sobrevivência</label>
+<input type="radio" name="sobrevivencia" value="+5">
+<input type="radio" name="sobrevivencia" value="+10">
+<input type="radio" name="sobrevivencia" value="+15">
+<button id="rolarsobrevivencia" type="button">Rolar</button>
+<span id="resultadosobrevivencia"></span>
+
+<p></p>
+<label>Tática</label>
+<input type="radio" name="tatica" value="+5">
+<input type="radio" name="tatica" value="+10">
+<input type="radio" name="tatica" value="+15">
+<button id="rolartatica" type="button">Rolar</button>
+<span id="resultadotatica"></span>
+
+<p></p>
+<label>Tecnologia</label>
+<input type="radio" name="tecnologia" value="+5">
+<input type="radio" name="tecnologia" value="+10">
+<input type="radio" name="tecnologia" value="+15">
+<button id="rolartecnologia" type="button">Rolar</button>
+<span id="resultadotecnologia"></span>
+
+<p></p>
+<label>Vontade</label>
+<input type="radio" name="vontade" value="+5">
+<input type="radio" name="vontade" value="+10">
+<input type="radio" name="vontade" value="+15">
+<button id="rolarvontade" type="button">Rolar</button>
+<span id="resultadovontade"></span>
+        </fieldset>
+        <script src="ficha.js"></script>
+        </form>
+    </body>
+</html>
